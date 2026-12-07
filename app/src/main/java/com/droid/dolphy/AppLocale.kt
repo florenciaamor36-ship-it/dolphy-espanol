@@ -32,7 +32,7 @@ object AppLocale {
     /** Tag stored by the user, or [LanguageCatalog.SYSTEM]. */
     fun storedTag(context: Context): String {
         val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-        return LanguageCatalog.normalizeTag(prefs.getString(KEY_LANGUAGE, LanguageCatalog.SYSTEM))
+        return LanguageCatalog.normalizeTag(prefs.getString(KEY_LANGUAGE, "es"))
     }
 
     /** Tag actually applied to resources: the stored one, or the device locale. */
